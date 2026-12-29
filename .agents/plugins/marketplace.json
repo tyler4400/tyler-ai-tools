@@ -1,0 +1,20 @@
+{
+  "name": "tyler-title-lab",
+  "interface": {
+    "displayName": "Title Lab"
+  },
+  "plugins": [
+    {
+      "name": "codex-smart-title",
+      "source": {
+        "source": "local",
+        "path": "./codex/smart-title/plugins/codex-smart-title"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

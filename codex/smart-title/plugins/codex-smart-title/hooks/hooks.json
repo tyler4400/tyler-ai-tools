@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "async": true,
+            "command": "/Applications/ChatGPT.app/Contents/Resources/node \"$PLUGIN_ROOT/main.mjs\" stop",
+            "timeout": 150
+          }
+        ]
+      }
+    ]
+  }
+}

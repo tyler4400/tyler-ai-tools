@@ -1,0 +1,10 @@
+{
+  "name": "codex-smart-title",
+  "version": "1.0.0",
+  "description": "在本地 Codex 桌面主聊天结束一轮后，使用 Gemini API 和 agy 的命名规范生成标题，检测手动修改并停止跟随。",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Codex Smart Title",
+    "shortDescription": "异步生成中文标题，保留手动改名"
+  }
+}

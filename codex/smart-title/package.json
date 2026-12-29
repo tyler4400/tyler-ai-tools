@@ -1,0 +1,11 @@
+{
+  "name": "codex-smart-title",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "status": "node plugins/codex-smart-title/main.mjs status",
+    "sync:agy": "node scripts/sync-agy.mjs"
+  }
+}
