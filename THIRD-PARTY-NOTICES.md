@@ -10,6 +10,8 @@
 
 ## 2. JetBrains Mono (SIL Open Font License 1.1)
 
-- **位置**：嵌入于 `chatgpt/coral-graphite/chatgpt-coral-graphite.user.css`（`JetBrainsMono-Regular.ttf` 与 `JetBrainsMono-Italic.ttf`，Version 2.304）
+- **位置**：
+  - `chatgpt/coral-graphite/chatgpt-coral-graphite.user.css`（`JetBrainsMono-Regular.ttf` 与 `JetBrainsMono-Italic.ttf`，Version 2.304）
+  - `codex/style-launcher/themes/coral-graphite.json`（同款 `JetBrainsMono-Regular.ttf` 与 `JetBrainsMono-Italic.ttf`，Version 2.304）
 - **版权**：Copyright 2020 The JetBrains Mono Project Authors (<https://github.com/JetBrains/JetBrainsMono>)
-- **许可**：SIL Open Font License, Version 1.1，完整文本见 [`chatgpt/coral-graphite/OFL.txt`](chatgpt/coral-graphite/OFL.txt)（同时已完整内嵌在 `chatgpt-coral-graphite.user.css` 注释头中，以满足单文件直接分发要求）
+- **许可**：SIL Open Font License, Version 1.1，完整文本见 [`chatgpt/coral-graphite/OFL.txt`](chatgpt/coral-graphite/OFL.txt) 与 [`codex/style-launcher/themes/OFL.txt`](codex/style-launcher/themes/OFL.txt)（同时已完整内嵌在各自样式 CSS 注释中，以满足单文件直接分发要求）

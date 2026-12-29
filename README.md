@@ -7,6 +7,7 @@
 | 目录 | 宿主 | 说明 |
 | --- | --- | --- |
 | [`codex/smart-title`](codex/smart-title/) | Codex Desktop (macOS) | 异步 Stop Hook，通过 Gemini API 与统一命名规范自动维护侧边栏标题，并保护手动改名 |
+| [`codex/style-launcher`](codex/style-launcher/) | Codex Desktop (macOS) | macOS 样式启动器源码、图标、构建脚本及配套「A · 珊瑚石墨」桌面阅读主题 |
 | [`chatgpt/coral-graphite`](chatgpt/coral-graphite/) | ChatGPT Web (Stylus) | 深色模式回答区「珊瑚石墨」阅读样式（正文、标题、行内代码、代码块与表格） |
 | [`cursor`](cursor/) | Cursor / Grok Build | 预留目录，后续纳入 Cursor / Grok Build 相关插件、主题与脚本 |
 
